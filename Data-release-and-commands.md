@@ -1,0 +1,25 @@
+# nanoCEM
+Welcome to the nanoCEM wiki! In this page, we released all data we used and related commands in our paper
+## RNA showcase(A2030 on rRNA from _E.coli_)
+Data:
+ 
+cmds: 
+```sh
+tar -zxvf 23s_rRNA_A2030.tar.gz
+cd 23s_rRNA_A2030
+current_events_magnifier.py f5c -i wt/file -c ivt/file -o f5c_result \
+--chrom NR_103073.1 --strand + \
+--pos 2030 \
+--ref 23S_rRNA.fasta \
+--base_shift 2 --rna --norm
+
+current_events_magnifier.py tombo -i wt/single -c ivt/single -o tombo_result \
+--chrom NR_103073.1 --strand + \
+--pos 2030 \
+--ref 23S_rRNA.fasta \
+--cpu 4  --rna --norm
+```
+
+current_events_magnifier.py f5c -i WGS_r941/file -c scWGA_941/file -o f5c_result \
+ --chrom 17 --pos 43281378 --len 10 --strand + \
+--ref ../../r1041_test/hg38.fa --base_shift 2 --norm
