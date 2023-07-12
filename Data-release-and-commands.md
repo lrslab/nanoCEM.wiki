@@ -38,6 +38,6 @@ current_events_magnifier.py f5c -i WGS_r941/file -c scWGA_941/file -o f5c_result
 
 current_events_magnifier.py tombo -i WGS_r941/single -c scWGA_941/single -o tombo_result \
  --chrom 17 --pos 43281378 --len 10 --strand + \
---ref hg38.fa --cpu 4 --norm
+ --ref hg38.fa --cpu 4 --norm
 
 ```
