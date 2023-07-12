@@ -7,7 +7,8 @@ https://figshare.com/projects/Nanopore_Current_Events_Magnifier_nanoCEM_a_novel_
 
 cmds: 
 ```sh
-# After download from figshare
+
+wget https://github.com/lrslab/nanoCEM/releases/download/main/23s_rRNA_A2030.tar.gz
 tar -zxvf 23s_rRNA_A2030.tar.gz
 cd 23s_rRNA_A2030
 current_events_magnifier.py f5c -i wt/file -c ivt/file -o f5c_result \
@@ -22,7 +23,8 @@ current_events_magnifier.py tombo -i wt/single -c ivt/single -o tombo_result \
 --ref 23S_rRNA.fasta \
 --cpu 4  --rna --norm
 ```
-
+## DNA showcase(A2030 on chr17 from hg38)
+wget 
 current_events_magnifier.py f5c -i WGS_r941/file -c scWGA_941/file -o f5c_result \
  --chrom 17 --pos 43281378 --len 10 --strand + \
 --ref ../../r1041_test/hg38.fa --base_shift 2 --norm
