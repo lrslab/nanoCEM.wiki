@@ -1,9 +1,9 @@
 # Showcases of nanoCEM
 On this page, we released all data we used and related commands in our paper
 ## Data release
-1. we uploaded to the [FigShare](
+1. Uploaded to the [FigShare](
 https://figshare.com/projects/Nanopore_Current_Events_Magnifier_nanoCEM_a_novel_tool_for_visualizing_current_events_in_modification_sites_of_nanopore_sequencing/172293).
-2. we uploaded to the [release](https://github.com/lrslab/nanoCEM/releases/tag/main) in our git.
+2. Uploaded to the [release](https://github.com/lrslab/nanoCEM/releases/tag/main) in our git.
 
 ## Commands
 ### RNA showcase(A2030 on rRNA from _E.coli_)
