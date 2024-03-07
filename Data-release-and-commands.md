@@ -16,13 +16,13 @@ current_events_magnifier f5c -i wt/file -c ivt/file -o f5c_result \
 --chrom NR_103073.1 --strand + \
 --pos 2030 \
 --ref 23S_rRNA.fasta \
---base_shift 2 --rna --norm
+--base_shift --rna --norm
 
 current_events_magnifier tombo -i wt/single -c ivt/single -o tombo_result \
 --chrom NR_103073.1 --strand + \
 --pos 2030 \
 --ref 23S_rRNA.fasta \
---cpu 4  --rna --norm
+--cpu 4 --rna --norm
 ```
 ### DNA showcase (C at chr17:43281378 from hg38)
 The file size of the human reference is too large, you can download it from NCBI first and unzip it.
@@ -34,7 +34,7 @@ cd hg38_chr17_43281378/
 
 current_events_magnifier f5c -i WGS_r941/file -c scWGA_941/file -o f5c_result \
  --chrom 17 --pos 43281378 --len 10 --strand + \
- --ref hg38.fa --base_shift 2 --norm
+ --ref hg38.fa --base_shift --norm
 
 current_events_magnifier tombo -i WGS_r941/single -c scWGA_941/single -o tombo_result \
  --chrom 17 --pos 43281378 --len 10 --strand + \
